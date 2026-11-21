@@ -1,7 +1,7 @@
 {
   "name": "mstep",
   "displayName": "fabbrica (mstep compatibility, deprecated)",
-  "version": "0.9.0",
+  "version": "0.9.1",
   "description": "Deprecated: install fab@moltavista instead and remove this entry. Compatibility entry for the fabbrica plugin (MCP tools, agent sessions, human decisions and steering); install only fab or mstep.",
   "author": {
     "name": "Møltavista",
