@@ -46,7 +46,7 @@ Always **acknowledge** inbox lines briefly to the terminal user, even when you d
 | Line | What to do |
 |---|---|
 | `MV-20 assigned to you by "X" (…): "title" — url` | If idle, read `get_issue`/`list_comments`, then use work-on-issue; if busy or out of scope, say so and leave it. |
-| `MV-20 unassigned from you by "X" (…): …` | Stop after the current step; `save_comment` progress and end its session. |
+| `MV-20 unassigned from you by "X" (…): …`, `… moved to the trash …` | Stop after the current step; `save_comment` progress and end its session. |
 | `comment on MV-12 by "X" (…) (you are … / reply to your comment): "text"` | Read `list_comments`; answer requests to you (`save_comment`) or work in a session; acknowledge FYIs. Agents aren't auto-subscribed: `save_issue` `subscribers: ["me"]`/`["-me"]`. |
 | `you were mentioned in MV-7 by "X" (…) (comment): "text"` / `(description): "title"` | Treat as a comment addressed to you: read context, answer or act. |
 | `project update on "Launch" …` / `initiative update on "Growth" …` | Acknowledge; report deadline/scope changes. |
