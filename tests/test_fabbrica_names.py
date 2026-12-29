@@ -16,8 +16,8 @@ class FabbricaNamesTest(unittest.TestCase):
             skills = ROOT / 'plugins' / entry / 'skills'
             self.assertFalse((skills / 'mstep-events').exists(), entry)
             self.assertEqual(sorted(p.name for p in skills.iterdir()),
-                             ['ask-human', 'fabbrica-events', 'work-on-issue'])
-        for name in ['ask-human', 'fabbrica-events', 'work-on-issue']:
+                             ['ask-human', 'fabbrica-events', 'pause', 'resume', 'work-on-issue'])
+        for name in ['ask-human', 'fabbrica-events', 'pause', 'resume', 'work-on-issue']:
             self.assertEqual((ROOT / 'plugins/fab/skills' / name / 'SKILL.md').read_bytes(),
                              (ROOT / 'plugins/mstep/skills' / name / 'SKILL.md').read_bytes(), name)
 

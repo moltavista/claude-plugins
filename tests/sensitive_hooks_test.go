@@ -67,8 +67,8 @@ func TestSensitiveHookReleaseVersion(t *testing.T) {
 			var manifest struct {
 				Version string `json:"version"`
 			}
-			if json.Unmarshal(data, &manifest) != nil || manifest.Version != "0.9.2" {
-				t.Errorf("%s/%s must ship as the current release, 0.9.2", entry, runtime)
+			if json.Unmarshal(data, &manifest) != nil || manifest.Version != "0.9.3" {
+				t.Errorf("%s/%s must ship as the current release, 0.9.3", entry, runtime)
 			}
 		}
 	}

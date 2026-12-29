@@ -9,6 +9,8 @@ fabbrica shows your work live on the issue as an **agent session** (state, plan,
 
 ## Start
 
+**One session per issue.** Keep one open fabbrica session for each issue you are actively working on. When parallel work spans several issues, start or resume one session for each issue and report that issue's plan and progress only in its session. Don't reuse one session to represent work on several issues. End the session when its issue is complete or when you hand the issue off; resume it if you take the issue up again.
+
 **Workspace:** pass `workspace` (slug) on every fabbrica call whenever you know it: from the issue link (`https://…/<workspace>/issue/MST-12`), an earlier result (`url`, `whoami`), or the user. Without it the server uses the workspace the identifier's team key implies, else your selected / only / most recently used one, which may not be the one you mean.
 
 **Assignment:** starting a session assigns the issue to you when nobody has it (agents become its delegate). If you already know (e.g. from `get_issue`) that it is assigned to someone else, ask the user before starting work on it. Only looking, reviewing or answering a question? Pass `assign: false`.
